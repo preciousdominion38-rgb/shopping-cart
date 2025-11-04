@@ -1,0 +1,52 @@
+.cart {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.07);
+  border-radius: 10px;
+  padding: 1rem;
+  color: white;
+  height: fit-content;
+  min-width: 250px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  margin-bottom: 1rem;
+}
+
+.image {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.qty {
+  width: 60px;
+  padding: 0.3rem;
+  margin-right: 0.5rem;
+  border-radius: 5px;
+  border: none;
+  text-align: center;
+}
+
+.remove {
+  background: #ff4d4d;
+  border: none;
+  padding: 0.3rem 0.7rem;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.total {
+  text-align: right;
+  margin-top: 1rem;
+  color: #00ffae;
+}
+
+.empty {
+  color: #aaa;
+  text-align: center;
+  margin: 1rem 0;
+}
